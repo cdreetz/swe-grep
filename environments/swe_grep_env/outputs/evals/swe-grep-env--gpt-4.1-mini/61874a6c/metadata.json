@@ -1,0 +1,1 @@
+{"env_id": "swe-grep-env", "env_args": {}, "model": "gpt-4.1-mini", "base_url": "https://api.openai.com/v1/", "num_examples": 5, "rollouts_per_example": 5, "sampling_args": {"n": 1, "extra_body": {}}, "time_ms": 231475.34012794495, "avg_reward": 0.4, "avg_metrics": {"correct_answer_reward_func": 0.4}, "state_columns": []}
